@@ -1,0 +1,9 @@
+import fs from "fs"
+
+const file = fs.readFileSync("data.txt").toString();
+
+const list = file.split("\n");
+
+const unique_list = [...new Set(list)];
+
+console.log(list.length, unique_list.length);
